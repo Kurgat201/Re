@@ -1,0 +1,218 @@
+# Re
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Kenya Betting Hub</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#060c1f;
+color:white;
+text-align:center;
+}
+
+h1{
+color:#00ffd0;
+}
+
+.header{
+
+background:#101a40;
+margin:15px;
+padding:22px;
+border-radius:14px;
+font-size:22px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.header:hover{
+
+background:#1a2d70;
+
+}
+
+.links{
+
+display:none;
+
+}
+
+.card{
+
+background:#0d1535;
+margin:10px auto;
+padding:15px;
+width:90%;
+max-width:450px;
+border-radius:12px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+transition:.3s;
+
+}
+
+.card:hover{
+
+background:#1a2d70;
+transform:scale(1.03);
+
+}
+
+a{
+
+color:#00ffd0;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+
+}
+
+.search{
+
+width:90%;
+max-width:420px;
+padding:12px;
+border-radius:10px;
+border:none;
+margin:15px;
+
+}
+
+.note{
+
+color:gray;
+font-size:14px;
+margin-top:10px;
+
+}
+
+</style>
+
+<script>
+
+function toggle(id){
+
+let x=document.getElementById(id);
+
+if(x.style.display==="block")
+
+x.style.display="none";
+
+else
+
+x.style.display="block";
+
+}
+
+function search(){
+
+let input=document.getElementById("search").value.toLowerCase();
+
+let cards=document.getElementsByClassName("card");
+
+for(let i=0;i<cards.length;i++){
+
+let text=cards[i].innerText.toLowerCase();
+
+if(text.includes(input))
+
+cards[i].style.display="flex";
+
+else
+
+cards[i].style.display="none";
+
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1>Kenya Betting Hub</h1>
+
+<div class="header"
+onclick="toggle('international')">
+
+International Licensed (No visible tax deduction)
+
+</div>
+
+<div class="links" id="international">
+
+<div class="card"><a href="https://betwinner.com" target="_blank">BetWinner</a></div>
+
+<div class="card"><a href="https://paripesa.co.ke">PariPesa</a></div>
+
+<div class="card"><a href="https://helabet.co.ke">Helabet</a></div>
+
+<div class="card"><a href="https://1xbet.co.ke">1xBet</a></div>
+
+<div class="card"><a href="https://22bet.co.ke">22Bet</a></div>
+
+<div class="card"><a href="https://melbet.co.ke">Melbet</a></div>
+
+<div class="card"><a href="https://megapari.com">Megapari</a></div>
+
+<div class="card"><a href="https://linebet.com">Linebet</a></div>
+
+<div class="card"><a href="https://sapphirebet.com">Sapphirebet</a></div>
+
+<div class="card"><a href="https://parimatch.co.ke">Parimatch</a></div>
+
+<div class="card"><a href="https://mostbet.com">Mostbet</a></div>
+
+<div class="card"><a href="https://sportsbet.io">Sportsbet.io</a></div>
+
+<div class="card"><a href="https://betboro.com">Betboro</a></div>
+
+<div class="card"><a href="https://frapapa.com">Frapapa</a></div>
+
+<div class="card"><a href="https://librabet.com">LibraBet</a></div>
+
+</div>
+
+
+<div class="header"
+onclick="toggle('kenyan')">
+
+Kenyan Licensed (Tax absorbed)
+
+</div>
+
+<div class="links" id="kenyan">
+
+<div class="card"><a href="https://betgr8.co.ke">Betgr8</a></div>
+
+<div class="card"><a href="https://dafabet.co.ke">Dafabet</a></div>
+
+<div class="card"><a href="https://betpawa.co.ke">Betpawa</a></div>
+
+<div class="card"><a href="https://gamepawa.co.ke">Gamepawa</a></div>
+
+<div class="card"><a href="https://kwikbet.co.ke">Kwikbet</a></div>
+
+</div>
+
+<p class="note">
+
+Always gamble responsibly
+
+</p>
+
+</body>
+
+</html>
